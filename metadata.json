@@ -1,0 +1,6 @@
+{
+  "name": "Visa5S — Tư vấn hồ sơ visa Hàn Quốc",
+  "description": "Visa5S tư vấn hồ sơ visa Hàn Quốc theo mục đích chuyến đi. Xem phạm vi hỗ trợ, cách tính chi phí và nhận checklist phù hợp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
