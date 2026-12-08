@@ -91,6 +91,7 @@ export const HOTLINE_TEL = 'tel:+84911909686';
 export const HOTLINE_SECONDARY_DISPLAY = '0967.686.101';
 export const HOTLINE_SECONDARY_TEL = 'tel:+84967686101';
 export const ZALO_URL = 'https://zalo.me/0911909686';
+export const WEBSITE_URL = 'https://visa5s.com.vn';
 export const CONTACT_EMAIL = 'info@visa5s.com.vn';
 export const TAX_REGISTRATION_NOTE =
   'Mã số thuế: 0313867506 do Sở Kế hoạch và Đầu tư Thành phố Hồ Chí Minh cấp lần đầu vào ngày 17/06/2016';
@@ -129,8 +130,8 @@ export const KVAC_NOTICE = {
 };
 
 export const HERO_IMAGE = {
-  src: 'https://lh3.googleusercontent.com/aida/ALJJyrBkZ5bQHJCfbMj2wi0JLsY3lJJMgBa-tyUlSKyrfamPawvyaov0tHorIw6g4ixYAG1im4zPq3wCHZ5S0k4agx2Zv9vTCdclq6DTogN83wImN41w-v7WwkEt5uebtbdKm5R9Ddp9f4Q8l5HNX771mZKdiclTiOTIOUGjIRW7BkwFqW3r1HxfJM2Gtcpds6a6TXR3u0G5eHwWUDE5sRBvzvA1HD8VUn2_E5RXOL703StAMVSCjQ',
-  alt: 'Toàn cảnh thủ đô Seoul Hàn Quốc vào buổi sáng với tháp Namsan và dãy núi phía xa',
+  src: '/assets/aistudio/image_9514ad18.png',
+  alt: 'Đội ngũ chuyên viên tư vấn hồ sơ visa tại văn phòng Visa5S',
 };
 
 export const NAV_ITEMS = [
