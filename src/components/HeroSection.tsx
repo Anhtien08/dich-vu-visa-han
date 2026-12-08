@@ -127,6 +127,20 @@ export function HeroSection() {
               className="w-full aspect-video lg:aspect-[4/3] object-cover rounded-lg lg:rounded-xl border border-light-outline-variant"
             />
           )}
+          <figcaption className="mt-gutter-sm px-gutter-md py-2.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-0.5">
+            <span className="font-title text-title-md text-light-primary">
+              {HERO_IMAGE.captionTitle}
+            </span>
+            <span className="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1.5">
+              <span
+                className="material-symbols-outlined text-[16px] text-light-secondary shrink-0"
+                aria-hidden="true"
+              >
+                location_on
+              </span>
+              <span>{HERO_IMAGE.captionAddress}</span>
+            </span>
+          </figcaption>
         </figure>
       </div>
     </section>

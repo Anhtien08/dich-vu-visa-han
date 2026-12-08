@@ -131,7 +131,9 @@ export const KVAC_NOTICE = {
 
 export const HERO_IMAGE = {
   src: '/assets/aistudio/image_9514ad18.png',
-  alt: 'Đội ngũ chuyên viên tư vấn hồ sơ visa tại văn phòng Visa5S',
+  alt: 'Đội ngũ chuyên viên tư vấn hồ sơ visa tại trụ sở Visa5S 370 Đường 3/2',
+  captionTitle: 'Đội ngũ chuyên viên nhà Visa5S',
+  captionAddress: 'Trụ sở: 370 Đường 3/2, P. Hòa Hưng, TP.HCM',
 };
 
 export const NAV_ITEMS = [
