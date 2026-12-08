@@ -86,6 +86,17 @@ export interface OfficeLocation {
   note: string;
 }
 
+export type VisaGrantCategory = 'all' | 'multi-10' | 'multi-3-5' | 'single-3m';
+
+export interface VisaGrantResult {
+  id: string;
+  src: string;
+  title: string;
+  category: Exclude<VisaGrantCategory, 'all'>;
+  meta: string;
+  alt: string;
+}
+
 export const HOTLINE_DISPLAY = '0911.909.686';
 export const HOTLINE_TEL = 'tel:+84911909686';
 export const HOTLINE_SECONDARY_DISPLAY = '0967.686.101';
@@ -139,6 +150,7 @@ export const HERO_IMAGE = {
 export const NAV_ITEMS = [
   { href: '#gia', label: 'Bảng giá' },
   { href: '#thoi-gian', label: 'Thời gian' },
+  { href: '#ket-qua-visa', label: 'Kết quả' },
   { href: '#ho-so', label: 'Hồ sơ' },
   { href: '#quy-trinh', label: 'Quy trình' },
   { href: '#van-phong', label: 'Văn phòng' },
@@ -771,6 +783,113 @@ export const FAQ_ITEMS: FaqItem[] = [
     question: 'Gửi yêu cầu tư vấn lần đầu cần thông tin gì?',
     answer:
       'Bạn chỉ cần để lại họ tên, số điện thoại, nhu cầu visa và khu vực cư trú; chưa cần gửi hộ chiếu, căn cước hay sao kê ngân hàng ở bước liên hệ ban đầu.',
+  },
+];
+
+export const VISA_GRANT_RESULTS: VisaGrantResult[] = [
+  {
+    id: 'result-10y-1',
+    src: '/assets/aistudio/visa_han_10nam_1_e7a15240.jpg',
+    title: 'Visa Hàn Quốc 10 năm (C-3-9 Multiple)',
+    category: 'multi-10',
+    meta: 'Nhiều lần · ĐSQ Hà Nội · 29/10/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 10 năm C-3-9 Multiple tại Đại sứ quán Hàn Quốc - khách hàng Visa5S',
+  },
+  {
+    id: 'result-5y-1',
+    src: '/assets/aistudio/h_n_3_f7be2ab8.jpg',
+    title: 'Visa Hàn Quốc 5 năm (C-3-91 Multiple)',
+    category: 'multi-3-5',
+    meta: 'Nhiều lần · LSQ TP.HCM · 25/11/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 5 năm C-3-91 Multiple tại Tổng Lãnh sự quán TP.HCM - khách hàng Visa5S',
+  },
+  {
+    id: 'result-3m-1',
+    src: '/assets/aistudio/han1_b194ee19.jpg',
+    title: 'Visa Hàn Quốc 3 tháng (C-3-9 Single)',
+    category: 'single-3m',
+    meta: '1 lần · LSQ TP.HCM · 30/11/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 3 tháng C-3-9 Single tại Tổng Lãnh sự quán TP.HCM - khách hàng Visa5S',
+  },
+  {
+    id: 'result-5y-2',
+    src: '/assets/aistudio/han5nam_5_e9aa5a30.jpg',
+    title: 'Visa Hàn Quốc 5 năm (C-3-9 Multiple)',
+    category: 'multi-3-5',
+    meta: 'Nhiều lần · LSQ TP.HCM · 06/11/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 5 năm C-3-9 Multiple cấp ngày 06/11/2026 - khách hàng Visa5S',
+  },
+  {
+    id: 'result-10y-2',
+    src: '/assets/aistudio/visahan_10_n_m_2_5af20ce8.jpg',
+    title: 'Visa Hàn Quốc 10 năm (C-3-9 Multiple)',
+    category: 'multi-10',
+    meta: 'Nhiều lần · ĐSQ Hà Nội · 29/10/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 10 năm C-3-9 Multiple tại Đại sứ quán Hàn Quốc cấp ngày 29/10/2026 - khách hàng Visa5S',
+  },
+  {
+    id: 'result-5y-3',
+    src: '/assets/aistudio/han5nam_3_90fc30fb.jpg',
+    title: 'Visa Hàn Quốc 5 năm (C-3-9 Multiple)',
+    category: 'multi-3-5',
+    meta: 'Nhiều lần · LSQ TP.HCM · 11/11/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 5 năm C-3-9 Multiple cấp ngày 11/11/2026 - khách hàng Visa5S',
+  },
+  {
+    id: 'result-3y-1',
+    src: '/assets/aistudio/h_n_2_c125771d.jpg',
+    title: 'Visa Hàn Quốc 3 năm (C-3-9 Multiple)',
+    category: 'multi-3-5',
+    meta: 'Nhiều lần · ĐSQ Hà Nội · 30/11/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 3 năm C-3-9 Multiple tại Đại sứ quán Hàn Quốc - khách hàng Visa5S',
+  },
+  {
+    id: 'result-3m-2',
+    src: '/assets/aistudio/han_3thang_0a67308f.jpg',
+    title: 'Visa Hàn Quốc 3 tháng (C-3-9 Single)',
+    category: 'single-3m',
+    meta: '1 lần · LSQ TP.HCM · 02/12/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 3 tháng C-3-9 Single cấp ngày 02/12/2026 - khách hàng Visa5S',
+  },
+  {
+    id: 'result-5y-4',
+    src: '/assets/aistudio/han5nam_4_26a4d8f9.jpg',
+    title: 'Visa Hàn Quốc 5 năm (C-3-9 Multiple)',
+    category: 'multi-3-5',
+    meta: 'Nhiều lần · LSQ TP.HCM · 10/11/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 5 năm C-3-9 Multiple cấp ngày 10/11/2026 - khách hàng Visa5S',
+  },
+  {
+    id: 'result-5y-5',
+    src: '/assets/aistudio/h_n5nam1_f58fd6bb.jpg',
+    title: 'Visa Hàn Quốc 5 năm (C-3-9 Multiple)',
+    category: 'multi-3-5',
+    meta: 'Nhiều lần · LSQ TP.HCM · 18/11/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 5 năm C-3-9 Multiple cấp ngày 18/11/2026 - khách hàng Visa5S',
+  },
+  {
+    id: 'result-3m-3',
+    src: '/assets/aistudio/visahan3_thang1_4b132f61.jpg',
+    title: 'Visa Hàn Quốc 3 tháng (C-3-9 Single)',
+    category: 'single-3m',
+    meta: '1 lần · LSQ TP.HCM · 29/10/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 3 tháng C-3-9 Single cấp ngày 29/10/2026 - khách hàng Visa5S',
+  },
+  {
+    id: 'result-5y-6',
+    src: '/assets/aistudio/han5nam2_14d848ed.jpg',
+    title: 'Visa Hàn Quốc 5 năm (C-3-9 Multiple)',
+    category: 'multi-3-5',
+    meta: 'Nhiều lần · LSQ TP.HCM · 12/11/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 5 năm C-3-9 Multiple cấp ngày 12/11/2026 - khách hàng Visa5S',
+  },
+  {
+    id: 'result-3m-4',
+    src: '/assets/aistudio/h_n_3_thang_c504668f.jpg',
+    title: 'Visa Hàn Quốc 3 tháng (C-3-9 Single)',
+    category: 'single-3m',
+    meta: '1 lần · LSQ TP.HCM · 02/12/2026',
+    alt: 'Thông báo cấp visa Hàn Quốc 3 tháng C-3-9 Single cấp ngày 02/12/2026 - khách hàng Visa5S',
   },
 ];
 

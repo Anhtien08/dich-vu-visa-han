@@ -9,7 +9,7 @@ export function ProcessSection() {
       <div className="max-w-6xl mx-auto md:px-gutter-lg flex flex-col gap-gutter-lg md:gap-gutter-xl">
         <div className="flex flex-col gap-gutter-sm max-w-3xl">
           <p className="font-mono text-mono-sm text-light-primary">
-            04 · Quy trình 4 bước
+            05 · Quy trình 4 bước
           </p>
           <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
             Quy trình làm visa Hàn Quốc tại Visa5S: 4 bước

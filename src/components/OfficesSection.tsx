@@ -19,7 +19,7 @@ export function OfficesSection() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
           <div className="flex flex-col gap-gutter-sm max-w-2xl">
             <p className="font-mono text-mono-sm text-light-primary">
-              09 · Hệ thống văn phòng & liên hệ trực tiếp
+              10 · Hệ thống văn phòng & liên hệ trực tiếp
             </p>
             <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
               Gặp chuyên viên Visa5S tại TP.HCM và Hà Nội

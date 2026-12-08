@@ -13,7 +13,7 @@ export function ReviewCasesSection({
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
           <div className="flex flex-col gap-gutter-sm max-w-2xl">
             <p className="font-mono text-mono-sm text-light-primary">
-              05 · Hồ sơ cần làm rõ
+              06 · Hồ sơ cần làm rõ
             </p>
             <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
               Hồ sơ có điểm cần làm rõ, Visa5S hỗ trợ thế nào?

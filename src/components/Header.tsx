@@ -17,7 +17,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
       {/* Desktop Header */}
-      <div className="hidden md:flex max-w-6xl mx-auto px-gutter-lg py-3 items-center justify-between gap-gutter-lg">
+      <div className="hidden md:flex max-w-6xl mx-auto px-gutter-lg py-3 items-center justify-between gap-gutter-md lg:gap-gutter-lg">
         <a
           href={WEBSITE_URL}
           target="_blank"
@@ -32,7 +32,7 @@ export function Header() {
           />
         </a>
 
-        <nav aria-label="Điều hướng chính" className="flex items-center gap-gutter-lg">
+        <nav aria-label="Điều hướng chính" className="flex items-center gap-gutter-md lg:gap-gutter-lg">
           {NAV_ITEMS.map((item) => (
             <a
               key={item.href}

@@ -12,6 +12,7 @@ import { PricingSection } from './components/PricingSection';
 import { ProcessSection } from './components/ProcessSection';
 import { ReviewCasesSection } from './components/ReviewCasesSection';
 import { TimelineSection } from './components/TimelineSection';
+import { VisaResultsSection } from './components/VisaResultsSection';
 import { WhyChooseSection } from './components/WhyChooseSection';
 import type { VisaNeed } from './data/visaData';
 
@@ -59,6 +60,7 @@ export default function App() {
         <HeroSection />
         <PricingSection onSelectPackage={handleSelectPackage} />
         <TimelineSection />
+        <VisaResultsSection />
         <ChecklistSection onSelectNeed={handleSelectNeed} />
         <ProcessSection />
         <ReviewCasesSection onSelectSituation={handleSelectSituation} />

@@ -15,7 +15,7 @@ export function FaqSection() {
       <div className="max-w-4xl mx-auto md:px-gutter-lg flex flex-col gap-gutter-lg md:gap-gutter-xl">
         <div className="flex flex-col gap-gutter-xs">
           <p className="font-mono text-mono-sm text-light-primary">
-            07 · Giải đáp nhanh
+            08 · Giải đáp nhanh
           </p>
           <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
             Câu hỏi thường gặp

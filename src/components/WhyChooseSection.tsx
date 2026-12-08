@@ -6,7 +6,7 @@ export function WhyChooseSection() {
       <div className="max-w-6xl mx-auto md:px-gutter-lg flex flex-col gap-gutter-lg md:gap-gutter-xl">
         <div className="flex flex-col gap-gutter-sm max-w-3xl">
           <p className="font-mono text-mono-sm text-light-primary">
-            06 · Giá trị & cam kết minh bạch
+            07 · Giá trị & cam kết minh bạch
           </p>
           <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
             Vì sao chọn Visa5S làm visa Hàn Quốc?

@@ -23,7 +23,7 @@ export function ChecklistSection({ onSelectNeed }: ChecklistSectionProps) {
         {/* Part A: Visa5S lo gì, bạn chuẩn bị gì */}
         <div className="flex flex-col gap-gutter-sm max-w-3xl">
           <p className="font-mono text-mono-sm text-light-primary">
-            03 · Phân chia trách nhiệm & danh mục hồ sơ
+            04 · Phân chia trách nhiệm & danh mục hồ sơ
           </p>
           <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
             Làm visa Hàn tại Visa5S: Visa5S lo gì, bạn chuẩn bị gì?
