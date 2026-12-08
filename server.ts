@@ -23,7 +23,6 @@ const VALID_NEEDS = new Set([
   'Công tác',
   'Thăm thân',
   'Visa 5 năm / 10 năm',
-  'Visa đoàn',
   'Visa nhiều lần',
 ]);
 

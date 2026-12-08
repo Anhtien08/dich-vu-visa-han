@@ -238,7 +238,6 @@ export function ConsultationForm({
                 <option value="Công tác">Công tác</option>
                 <option value="Thăm thân">Thăm thân</option>
                 <option value="Visa 5 năm / 10 năm">Visa 5 năm / 10 năm</option>
-                <option value="Visa đoàn">Visa đoàn</option>
               </select>
               {errors.nhuCau && (
                 <span
